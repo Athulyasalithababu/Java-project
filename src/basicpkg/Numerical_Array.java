@@ -1,0 +1,32 @@
+package basicpkg;
+
+import java.util.Scanner;
+
+public class Numerical_Array {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		
+		Scanner sc=new Scanner(System.in);
+		
+	System.out.println("Enter size of array");
+	int arraySize=sc.nextInt();//4
+		
+	int marks[]= new int[arraySize];
+	System.out.println("Enter array element:");
+	
+	for (int i=0;i<arraySize;i++)
+	{
+	marks[i]=sc.nextInt();
+	
+	}
+	System.out.println("entered numbers:");
+	for(int i=0; i<arraySize; i++) 
+	{
+		System.out.println(marks[i]);
+	}
+	sc.close();	
+	}
+
+}
